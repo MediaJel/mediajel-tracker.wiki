@@ -1,5 +1,6 @@
 # Google Ads/Google analytics conversion tracking:
 
+Instruction set on how to set up Google analytics/Google ads conversion tracking
 
 ## Pre-requisites:
 - GTM account access 
@@ -57,7 +58,7 @@ There are 3 methods to implement conversion tracking, each with their own side-e
 14. Ensure that the conversion is configured correctly via these settings. Note: The settings can be found if you click the name of the conversion action. In our case we would click the conversion action named “Purchases (All) (All Web Site Data)”:
 
 
-Given scenario:
+### Given scenario:
 
 User sees our ad > User clicks our ad > Log off … > 1 week later, user decides to google CloudCannabis > buys something
 
@@ -65,7 +66,7 @@ Google analytics - NOT COUNT AS A CONVERSION
 Google Ads - COUNT AS A CONVERSION
 
 
-FAQ:
+## FAQ:
 
 Q: Why are there discrepancies between Google ads & Google analytics?
 
