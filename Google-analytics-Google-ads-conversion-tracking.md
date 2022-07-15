@@ -68,6 +68,9 @@ Google Ads - COUNT AS A CONVERSION
 
 ## FAQ:
 
+Q: Where can you check the UTM urls of an ad campaign?
+A: Navigate to the ads account of the client. Click on Campaigns > Select the "Campaign Name" from the table > Click "Asset groups" > Click "Edit assets" > Check the "Final URL" field value. That would be the UTM url for the given ad creative.
+
 Q: Why are there discrepancies between Google ads & Google analytics?
 
 Q: Google analytics goal does not show up in Google ads when importing?
