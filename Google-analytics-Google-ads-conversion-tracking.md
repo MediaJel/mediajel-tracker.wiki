@@ -24,15 +24,20 @@ There are 3 methods to implement conversion tracking, each with their own side-e
 1. Ensure prerequisites are fulfilled
 2. Go to the Google Analytics account of the client
 3. Create a Google analytics goal (Admin > View > Goals)
+![image](https://user-images.githubusercontent.com/105661586/179479730-41389b21-9578-49b1-ada1-990b2817d054.png)
     * Goal setup:
         * Set Goal setup to “Custom”
+![image](https://user-images.githubusercontent.com/105661586/179479771-1804f216-451f-46b1-900f-872568300a7c.png)
+![image](https://user-images.githubusercontent.com/105661586/179479843-774639dc-53f6-4be3-9691-f28455d5d738.png)
         * Set Goal name to “Purchases (All)”
         * Set Goal type as “Event”
     * Setting of Goal details:
         * Set “Category” to “Purchase”
         * Set “Action” to “Purchase”
         * Set “Label” to “Purchase”
-        * Set “Value” to “Greater than” 0
+        * Set “Value” to “Greater than” 0                      
+![image](https://user-images.githubusercontent.com/105661586/179480208-5548975f-3dd8-4cb6-a237-aada855f7981.png)
+
 4. Go to Google tag manager. At this point we’ll implement a GTM UA tag to track conversions for our created goal.
     * Create a “Variable” to represent the transaction total of a purchase
     * Optionally, create a “Variable” to represent the transaction ID of a purchase
@@ -46,16 +51,29 @@ There are 3 methods to implement conversion tracking, each with their own side-e
         * Set Non-Interaction Hit to “True”
         * Check the checkbox “Enable overriding settings in this tag”
         * Provide the Tracking ID. The tracking ID is the UA view ID that’s usually in this format (UA-XXXXXXXXX-X)
+![image](https://user-images.githubusercontent.com/105661586/179480571-95078aa2-264e-48c5-9906-b7e876259549.png)
+![image](https://user-images.githubusercontent.com/105661586/179480594-91566fc7-2e4e-4ab7-a9bb-3c2f7ca6de06.png)
+
+
 5. At this point, it’d be best for you to publish the changes for testing. Use the UTM urls provided by the Paid search team to test if transactions happened. 
 6. To check if UA is tracking everything correctly navigate back to the client’s Google analytics account. Go to Realtime > Conversions (To check conversions)
+![image](https://user-images.githubusercontent.com/105661586/179480689-b8dc6ecd-471b-4c35-906a-fada0aa9bbbc.png)
 7. After you are getting some “Goal hits” for your recently created goal, that means Goal tracking has been implemented properly. To check if the “Conversion value” (I.E. Transaction total is implemented correctly. Navigate to Conversions > Goals > Overview
+![image](https://user-images.githubusercontent.com/105661586/179480743-ca15be03-b31b-47e8-b464-4ed219ae33d8.png)
 8. Navigate to Google ads and import the google analytics goal. First search for the Google ads account
+![image](https://user-images.githubusercontent.com/105661586/179480786-6b0f5ed3-862f-43f8-abe0-6e4eadc16fd2.png)
 9. Then navigate to “Tools and settings” > “Measurement” > “Conversions” 
+![image](https://user-images.githubusercontent.com/105661586/179480836-90621522-5ead-4346-9db5-497791705020.png)
 10. Click the “New conversion” button
+![image](https://user-images.githubusercontent.com/105661586/179480899-9a900f58-aacd-4210-af10-fe91da29bfb6.png)
 11. Select “Import then Select the “Google analytics (UA)” option
+![image](https://user-images.githubusercontent.com/105661586/179480927-2637125b-1104-43e7-bb02-a9d9cb046d87.png)
 12. You should see a table with the “Purchases (All)” conversion at this point. Currently the table is empty since I’ve already imported it. 
+![image](https://user-images.githubusercontent.com/105661586/179480977-dffd98ad-61e7-4140-8af8-3078d80e48d9.png)
 13. If everything was implemented correctly, you should see something like this. Please wait for at least 2 days for conversions to come in.
+![image](https://user-images.githubusercontent.com/105661586/179481031-855767ef-b6bd-47fc-ad66-12ae7e1b04cc.png)
 14. Ensure that the conversion is configured correctly via these settings. Note: The settings can be found if you click the name of the conversion action. In our case we would click the conversion action named “Purchases (All) (All Web Site Data)”:
+![image](https://user-images.githubusercontent.com/105661586/179481071-70c9a9fd-c79b-44aa-b03e-9b2625c4eb3f.png)
 
 
 ### Given scenario:
