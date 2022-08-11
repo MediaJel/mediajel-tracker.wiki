@@ -118,6 +118,24 @@ Google Ads - COUNT AS A CONVERSION
 8. Go to the GTM container of the designated site & create a "Tag"
   * Set "Tag" name to "Google ads Purchase"
   * Set "Tag type" to "Google Ads Conversion Tracking"
+  * Set "Conversion ID" to label provided on step 7
+  * Set "Conversion Label" to value provided on step 7
+  * Set "Conversion Value" to a custom GTM variable that contains the transaction order value
+  * Set "Transaction ID" to a custom GTM variable that contains the transaction ID
+  * Set "Currency Code" to "USD"
+  * Set "Trigger" to a custom GTM trigger of when the transactions occures (Transaction order value & transaction ID must be present in the data layer here)
+
+![image](https://user-images.githubusercontent.com/69985528/184197125-03a9fb88-7fcf-4b3c-b8b6-d30e38eb8adf.png)
+
+9. Do some testing & Go back to `ads.google.com` under the same account you created the conversion action when following this guide
+  * You should see your conversion action here `Purchase` with 0 `All conv.` and 0 `All conv. value`
+  * Check back in the following days (Around 24 - 48 hours)  if the numbers increase
+  * If numbers increase, then everything is implemented correctly
+  * If numbers still stay at 0, you've made a mistake.
+![image](https://user-images.githubusercontent.com/69985528/184197974-17ff55bd-f7c4-4815-8d1b-28090a2f1260.png)
+
+  
+
 
 
 ## FAQ:
