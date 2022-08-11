@@ -83,6 +83,42 @@ User sees our ad > User clicks our ad > Log off … > 1 week later, user decides
 Google analytics - NOT COUNT AS A CONVERSION
 Google Ads - COUNT AS A CONVERSION
 
+## Tracking conversions via Google Ads Conversion tags
+
+1. Go to ads.google.com with your manager account & navigate to the client
+![image](https://user-images.githubusercontent.com/69985528/184193309-42398318-e524-4389-a969-3fa76132d31d.png)
+
+2. On the top toolbar go to `tools and settings` > `conversions` > `New conversion action` > `Website`
+![image](https://user-images.githubusercontent.com/69985528/184193522-b9e4e434-f022-4f1d-8772-4b4fe367ce7b.png)
+
+3. Enter the website URL and click `Scan`
+![image](https://user-images.githubusercontent.com/69985528/184193396-8a130be7-bd4d-4e82-b9c0-6cbc57f5b371.png)
+
+4. Scroll down & click on "Add conversion action manually"
+![image](https://user-images.githubusercontent.com/69985528/184195513-8e5d3322-f2f4-47ea-a5cb-aac360f13db2.png)
+
+5. Setting Conversion action details
+  * Set "Goal and action optimization" to Purchase
+  * Set "Conversion Name" to "Purchase
+  * Set "Value" to "Use different values for each conversion"
+  * Set "Count" to "Every"
+  * Set "Attribution model" to either "Data-drive" or "Last Click" (Ask Ops)
+  * Click "Done"
+
+![image](https://user-images.githubusercontent.com/69985528/184195852-df901c78-b5f0-402a-8031-ce9c9bc2f8d9.png)
+![image](https://user-images.githubusercontent.com/69985528/184196083-d4991249-f251-4f36-80eb-5ab4352711af.png)
+
+6. Click "Save and continue"
+![image](https://user-images.githubusercontent.com/69985528/184196157-8e8f7f05-11c9-4934-abed-b71b88fecedd.png)
+
+7. Click on "Use Google Tag Manager" if GTM container is available. You should see the Conversion ID here. Take note of these values
+![image](https://user-images.githubusercontent.com/69985528/184196450-767dfd1e-0a61-4a19-a5b3-56c64ea22fc2.png)
+
+
+8. Go to the GTM container of the designated site & create a "Tag"
+  * Set "Tag" name to "Google ads Purchase"
+  * Set "Tag type" to "Google Ads Conversion Tracking"
+
 
 ## FAQ:
 
