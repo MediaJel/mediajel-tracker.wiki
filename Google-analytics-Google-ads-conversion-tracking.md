@@ -76,13 +76,6 @@ There are 3 methods to implement conversion tracking, each with their own side-e
 ![image](https://user-images.githubusercontent.com/105661586/179481071-70c9a9fd-c79b-44aa-b03e-9b2625c4eb3f.png)
 
 
-### Given scenario:
-
-User sees our ad > User clicks our ad > Log off … > 1 week later, user decides to google CloudCannabis > buys something
-
-Google analytics - NOT COUNT AS A CONVERSION
-Google Ads - COUNT AS A CONVERSION
-
 ## Tracking conversions via Google Ads Conversion tags
 
 1. Go to ads.google.com with your manager account & navigate to the client
@@ -139,7 +132,10 @@ Google Ads - COUNT AS A CONVERSION
 
 
 ## FAQ:
+Q: Given scenario User sees our ad > User clicks our ad > Log off … > 1 week later, user decides to google CloudCannabis > buys something
 
+A: Google analytics - NOT COUNT AS A CONVERSION
+   Google Ads - COUNT AS A CONVERSION
 Q: Where can you check the UTM urls of an ad campaign?
 
 A: Navigate to the ads account of the client. Click on Campaigns > Select the "Campaign Name" from the table > Click "Asset groups" > Click "Edit assets" > Check the "Final URL" field value. That would be the UTM url for the given ad creative.
