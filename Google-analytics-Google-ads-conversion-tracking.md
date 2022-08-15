@@ -132,15 +132,21 @@ There are 3 methods to implement conversion tracking, each with their own side-e
 
 
 ## FAQ:
-Q: Given scenario User sees our ad > User clicks our ad > Log off … > 1 week later, user decides to google CloudCannabis > buys something
 
-A: Google analytics - NOT COUNT AS A CONVERSION
-   Google Ads - COUNT AS A CONVERSION
 Q: Where can you check the UTM urls of an ad campaign?
 
 A: Navigate to the ads account of the client. Click on Campaigns > Select the "Campaign Name" from the table > Click "Asset groups" > Click "Edit assets" > Check the "Final URL" field value. That would be the UTM url for the given ad creative.
 
 Q: Why are there discrepancies between Google ads & Google analytics?
+
+Given scenario User sees our ad > User clicks our ad > Log off … > 1 week later, user decides to google CloudCannabis > buys something
+
+A: Google analytics - NOT COUNT AS A CONVERSION
+   Google Ads - COUNT AS A CONVERSION
+
+Q: Google ads differences of "Results" column, "Conversions" column, and "All Conv." column
+
+A: https://support.google.com/google-ads/answer/12007894#resultvsconv/allconv
 
 Q: Google analytics goal does not show up in Google ads when importing?
 
