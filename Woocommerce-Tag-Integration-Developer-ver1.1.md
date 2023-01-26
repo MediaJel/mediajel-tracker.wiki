@@ -17,9 +17,39 @@
 4.	Add the generated Mediajel Tag below. 
 
 ### (Mediajel Tag script Example)
+```
+function woocommerce_tracker() { ?>
 
-[WoocommerceTag.txt](https://github.com/MediaJel/mediajel-tracker/files/10510873/WoocommerceTag.txt)
+<!-- Header scripts go here -->
+  <script src='https://tags.cnna.io/?appId=Test&environment=woocommerce'> </script>
+<!-- Header scripts go here -->    
 
+<?php
+  $product = array();
+    global $wp_query;
+    if( !empty( $wp_query->query_vars[ 'order-received' ] ) ) {
+    $order = wc_get_order( $wp_query->query_vars[ 'order-received' ] );
+    $items = $order->get_items();
+    if(!empty($items)) {
+      foreach($items as $item) {
+        $product[] = $item->get_data();
+      }
+    }
+
+    $check = get_post_meta( $order->get_id(), 'thank_you_page_check', true );
+    if ( $check ) {
+      return;
+    }
+    update_post_meta( $order->get_id(), 'thank_you_page_check', true );
+?>
+    <script> 
+      var transactionOrder = <?php echo $order; ?>;
+      var transactionItems = <?php echo json_encode($product); ?>;
+    </script>
+<?php }
+}
+add_action( 'wp_head', 'woocommerce_tracker' );
+```
 
 
 # Woocommerce/Wordpress Process
