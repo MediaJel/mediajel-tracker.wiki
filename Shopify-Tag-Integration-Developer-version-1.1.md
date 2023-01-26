@@ -1,10 +1,10 @@
-**You need the following:**
+# **You need the following:**
 
 -  Need Shopify Store Access – this will be provided by the Client.
 -  Mediajel Tag – this will be generated using the Mediajel Dashboard.
 -  Liquid M Tag – this will be provided by Ben Malone or Hannah Pruett
 
-**Mediajel Tag**
+# **Mediajel Tag**
 1.	Log in to mediajel.io
 2.	Go to Display>”wrench” icon>Universal Tag
 
@@ -18,8 +18,15 @@
 
 4.	Add the generated Mediajel Tag with the provided tag below. Sometimes there can be two Cart Providers for Shopify. In this case it is meadow for the "theme.liquid" and shopify for "additional tag".
 
-**(Mediajel Tab script)**
+### **(Liquid M script)**
+<script type="text/javascript">(function(c,d){var a=document.createElement("script");a.type="text/javascript";a.async=!0;a.src="https://tracking.lqm.io/odin/handle_sync.js?seg=BEHCOD9f4o2asg6lBXKCUg&gdpr="+("1"===c?"1":"0")+"&gdpr_consent="+(d?encodeURIComponent(d):"")+"&cb="+(new Date).getTime();var b=document.getElementsByTagName("script")[0];b.parentNode.insertBefore(a,b)})();</script>
+
+### **(Mediajel Tag script)**
 <script src='https://tags.cnna.io/?appId=[add App Id here]&environment=[add Cart Provider here]'> </script>
 
-**(Liquid M script)**
-<script type="text/javascript">(function(c,d){var a=document.createElement("script");a.type="text/javascript";a.async=!0;a.src="https://tracking.lqm.io/odin/handle_sync.js?seg=BEHCOD9f4o2asg6lBXKCUg&gdpr="+("1"===c?"1":"0")+"&gdpr_consent="+(d?encodeURIComponent(d):"")+"&cb="+(new Date).getTime();var b=document.getElementsByTagName("script")[0];b.parentNode.insertBefore(a,b)})();</script>
+
+# Shopify Procedure
+1.	Log in to Shopify Store: https://www.shopify.com/
+2.	Go to Order Store>Themes>Ellipsis (3 dots)>Edit code
+
+![Shopify4](https://user-images.githubusercontent.com/99343995/214867623-a7ce0d1f-c915-4759-b971-bcf4fe9549fd.jpg)
