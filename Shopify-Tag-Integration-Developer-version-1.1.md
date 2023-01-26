@@ -19,12 +19,12 @@
 4.	Add the generated Mediajel Tag with the provided tag below. Sometimes there can be two Cart Providers for Shopify. In this case it is meadow for the "theme.liquid" and shopify for "additional tag".
 
 ### **(Liquid M script)**
-```
+```php
 <script type="text/javascript">(function(c,d){var a=document.createElement("script");a.type="text/javascript";a.async=!0;a.src="https://tracking.lqm.io/odin/handle_sync.js?seg=BEHCOD9f4o2asg6lBXKCUg&gdpr="+("1"===c?"1":"0")+"&gdpr_consent="+(d?encodeURIComponent(d):"")+"&cb="+(new Date).getTime();var b=document.getElementsByTagName("script")[0];b.parentNode.insertBefore(a,b)})();</script>
 ```
 
 ### **(Mediajel Tag script)**
-```
+```php
 <script src='https://tags.cnna.io/?appId=[add App Id here]&environment=[add Cart Provider here]'> </script>
 ```
 
@@ -42,11 +42,11 @@
 4.	For the Additional script, go back to the Shopify homepage and click Settings (bottom part of menu). From Settings, go to Checkout and Accounts>Scroll down to Order Status Page and add the second tag to Additional script text box. Then click Save on the bottom part of the page.
 
 ### (Mediajel Tag script)
-```
+```php
 <script src='https://tags.cnna.io/?appId=[add App Id here]&environment=[add Cart Provider here]'> </script>
 ```
 ### (Liquid M script)
-```
+```php
 <script type="text/javascript">(function(c,d){var a=document.createElement("script");a.type="text/javascript";a.async=!0;a.src="https://tracking.lqm.io/odin/handle_sync.js?seg=BEHCOD9f4o2asg6lBXKCUg&gdpr="+("1"===c?"1":"0")+"&gdpr_consent="+(d?encodeURIComponent(d):"")+"&cb="+(new Date).getTime();var b=document.getElementsByTagName("script")[0];b.parentNode.insertBefore(a,b)})();</script>
 ```
 
@@ -60,7 +60,7 @@
 5.	To Test if the tag integration is working you need to do the following:
 
    a. Create a query on Snowflake – 
-```
+```php
     select *
     from "DATA_COLLECTION_DB"."SNOWPLOW"."COMMERCE_TRANSACTIONS"
     where APP_ID like any ('%[add your App ID here]%')
