@@ -84,7 +84,7 @@ f. Activate the plugin.
 5.	To Test if the tag integration is working you need to do the following:
 
    a.	Create a query on Snowflake – 
-```
+```sql
 select *
 from "DATA_COLLECTION_DB"."SNOWPLOW"."COMMERCE_TRANSACTIONS"
 where APP_ID like any ('%[add your App ID here]%')
