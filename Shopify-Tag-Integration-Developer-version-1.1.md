@@ -59,9 +59,12 @@
     order by COLLECTOR_TSTAMP desc
 
     b. Install Snowplow addin to Chrome and test if page view is showing up. It must show “collector.dmp.cnna.io”, sometime there can be multiple providers.
+
 ![Shopify9](https://user-images.githubusercontent.com/99343995/214870046-4aa99f5b-53b3-4ff0-aa6b-db506249c242.jpg)
 
-    c. If possible, create a test transaction by going to the page and fill up a test transaction. NOTE: you need to specify on the Comment that it is a 
-TEST transaction. For Example: THIS IS A TEST TRANSACTION, DO NOT PROCESS.
+   c. If possible, create a test transaction by going to the page and fill up a test transaction. 
+    
+    NOTE: you need to specify on the Comment that it is a TEST transaction. 
+    For Example: THIS IS A TEST TRANSACTION, DO NOT PROCESS.
 
-    d. It takes about 2-4 hours from the time you entered the tags to reflect on the snowflake database.
+   d. It takes about 2-4 hours from the time you entered the tags to reflect on the snowflake database.
