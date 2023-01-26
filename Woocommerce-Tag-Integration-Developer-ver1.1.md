@@ -84,11 +84,12 @@ f. Activate the plugin.
 5.	To Test if the tag integration is working you need to do the following:
 
    a.	Create a query on Snowflake – 
-
+```
 select *
 from "DATA_COLLECTION_DB"."SNOWPLOW"."COMMERCE_TRANSACTIONS"
 where APP_ID like any ('%[add your App ID here]%')
 order by COLLECTOR_TSTAMP desc
+```
 
    b.	Install Snowplow addin to Chrome and test if page view is showing up on the Client’s web page by pressing F12. It must show "collector.dmp.cnna.io".
 
