@@ -17,7 +17,7 @@
 4.	Add the generated Mediajel Tag below. 
 
 ### (Mediajel Tag script Example)
-```
+```php
 function woocommerce_tracker() { ?>
 
 <!-- Header scripts go here -->
