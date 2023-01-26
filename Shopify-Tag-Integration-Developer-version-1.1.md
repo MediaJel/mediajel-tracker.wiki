@@ -74,6 +74,7 @@
    c. If possible, create a test transaction by going to the page and fill up a test transaction. 
     
 NOTE: you need to specify on the Comment that it is a TEST transaction. 
+
 For Example: THIS IS A TEST TRANSACTION, DO NOT PROCESS.
 
    d. It takes about 2-4 hours from the time you entered the tags to reflect on the snowflake database.
