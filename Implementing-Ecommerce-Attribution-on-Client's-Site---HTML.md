@@ -36,7 +36,7 @@ window.tracker('trackAddToCart',
 Execute this javascript on a remove from cart event. The static values below are supposed to represent the variables that pertain to the context of data you would pass in programmatically from your site. You would swap out the static values with your own site’s cart properties during a remove from cart event.
 
 ```javascript
-indow.tracker('trackRemoveFromCart', 
+window.tracker('trackRemoveFromCart', 
 '000345',             // order ID - string
 'blue tie',           // product name - string
 'clothing',           // category - string 
