@@ -1,5 +1,3 @@
-# Implementing Ecommerce Attribution on Client's Site
-
 ## Ensure our Tracking Pixel is installed on your site’s <head> tag:
 Your tracking pixel may look something like this. This is a very important step as failure to add our tag on
 Your site’s [headers](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/head) will NOT instantiate our attribution SDK. Please note that this script should fire on all pages to ensure seamless attribution.
