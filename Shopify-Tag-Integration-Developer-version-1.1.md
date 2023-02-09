@@ -19,12 +19,12 @@
 4.	Add the generated Mediajel Tag with the provided tag below. Sometimes there can be two Cart Providers for Shopify. In this case it is meadow for the "theme.liquid" and shopify for "additional tag".
 
 ### **(Liquid M script)**
-```php
+```javascript
 <script type="text/javascript">(function(c,d){var a=document.createElement("script");a.type="text/javascript";a.async=!0;a.src="https://tracking.lqm.io/odin/handle_sync.js?seg=BEHCOD9f4o2asg6lBXKCUg&gdpr="+("1"===c?"1":"0")+"&gdpr_consent="+(d?encodeURIComponent(d):"")+"&cb="+(new Date).getTime();var b=document.getElementsByTagName("script")[0];b.parentNode.insertBefore(a,b)})();</script>
 ```
 
 ### **(Mediajel Tag script)**
-```php
+```javascript
 <script src='https://tags.cnna.io/?appId=[add App Id here]&environment=[add Cart Provider here]'> </script>
 ```
 
@@ -42,11 +42,11 @@
 4.	For the Additional script, go back to the Shopify homepage and click Settings (bottom part of menu). From Settings, go to Checkout and Accounts>Scroll down to Order Status Page and add the second tag to Additional script text box. Then click Save on the bottom part of the page.
 
 ### (Mediajel Tag script)
-```php
+```javascript
 <script src='https://tags.cnna.io/?appId=[add App Id here]&environment=[add Cart Provider here]'> </script>
 ```
 ### (Liquid M script)
-```php
+```javascript
 <script type="text/javascript">(function(c,d){var a=document.createElement("script");a.type="text/javascript";a.async=!0;a.src="https://tracking.lqm.io/odin/handle_sync.js?seg=BEHCOD9f4o2asg6lBXKCUg&gdpr="+("1"===c?"1":"0")+"&gdpr_consent="+(d?encodeURIComponent(d):"")+"&cb="+(new Date).getTime();var b=document.getElementsByTagName("script")[0];b.parentNode.insertBefore(a,b)})();</script>
 ```
 
@@ -56,6 +56,18 @@
 ![Shopify7](https://user-images.githubusercontent.com/99343995/214868724-95a7812b-2363-4d82-8b29-d0cea739444c.jpg)
 
 ![Shopify8](https://user-images.githubusercontent.com/99343995/214868745-83382a58-5b89-420f-9803-efe70b338a90.jpg)
+
+
+The script for Check out should be similar like this: 
+```javascript
+<!-- SM Services eCommerce Attribution START -->
+  {% if first_time_accessed %}
+  window.Shopify.checkout.liquid_order_name = {{ order.order_number }}
+  <script src='https://tags.cnna.io/?appId=[APP_ID HERE]&environment=shopify'> </script>
+{% endif %}
+  <script type="text/javascript">(function(c,d){var a=document.createElement("script");a.type="text/javascript";a.async=!0;a.src="https://tracking.lqm.io/odin/handle_sync.js?seg=G9LaNcbHQ7aAy6uSrwv9SA&gdpr="+("1"===c?"1":"0")+"&gdpr_consent="+(d?encodeURIComponent(d):"")+"&cb="+(new Date).getTime();var b=document.getElementsByTagName("script")[0];b.parentNode.insertBefore(a,b)})();</script>
+  <!-- SM Services eCommerce Attribution END -->
+```
 
 5.	To Test if the tag integration is working you need to do the following:
 
